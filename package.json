@@ -1,0 +1,17 @@
+{
+  "name": "latens-next",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LATENS — confidential GPU compute market (Next.js)",
+  "scripts": {
+    "dev": "node node_modules/next/dist/bin/next dev",
+    "build": "node node_modules/next/dist/bin/next build",
+    "start": "node node_modules/next/dist/bin/next start",
+    "lint": "node node_modules/next/dist/bin/next lint"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
